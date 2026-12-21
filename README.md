@@ -1,1 +1,4 @@
-# Web-Development-Practicals
+- **Developer:** Harsh Kumar Sahu
+- **ERP:** RU-26-02383
+- **SECTION:** 1A2
+- **Course & Branch:** Btech CSE Core
