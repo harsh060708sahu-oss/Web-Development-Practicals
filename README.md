@@ -1,4 +1,4 @@
 - **NAME:** Harsh Kumar Sahu
 - **ERP:** RU-26-02383
 - **SECTION:** 1A2
-- **COURSE & BRANCHh:** Btech CSE Core
+- **COURSE & BRANCH:** Btech CSE Core
